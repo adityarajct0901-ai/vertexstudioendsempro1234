@@ -1,0 +1,383 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Open Sans', sans-serif;
+  color: var(--text);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.wrap {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.hero {
+  min-height: 82vh;
+  background: linear-gradient(rgba(15, 15, 15, 0.78), rgba(15, 15, 15, 0.85)),
+    url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80')
+      center / cover no-repeat;
+  color: var(--light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero-logo {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  border: 3px solid var(--light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: 46px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.hero p {
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #cfcfcf;
+  margin-bottom: 32px;
+}
+
+.btn-green {
+  display: inline-block;
+  background: var(--green);
+  color: #fff;
+  padding: 13px 34px;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-green:hover {
+  background: var(--green-dark);
+}
+
+.navbar {
+  background: var(--light);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.nav-inner {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--dark);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.nav-links a:hover {
+  color: var(--green);
+}
+
+.nav-btn {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-alt {
+  background: var(--gray-bg);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  text-transform: uppercase;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.about-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.about-img {
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  height: 340px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.about-copy h3 {
+  font-size: 22px;
+  margin-bottom: 14px;
+  color: var(--dark);
+}
+
+.about-copy p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.about-list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.about-list li {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.service-box {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.service-box img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.service-body {
+  padding: 22px;
+}
+
+.service-body h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: var(--dark);
+}
+
+.service-body p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  text-align: center;
+}
+
+.team-card {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 24px;
+}
+
+.team-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+}
+
+.team-card h3 {
+  font-size: 18px;
+  color: var(--dark);
+}
+
+.team-card span {
+  display: block;
+  font-size: 13px;
+  color: var(--green);
+  font-weight: 600;
+  margin: 4px 0 10px;
+  text-transform: uppercase;
+}
+
+.team-card p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 40px;
+}
+
+.contact-item {
+  margin-bottom: 22px;
+}
+
+.contact-item h4 {
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  color: var(--dark);
+}
+
+.contact-item p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.contact-msg {
+  font-size: 14px;
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+.footer {
+  background: var(--dark);
+  color: #bbbbbb;
+  text-align: center;
+  padding: 36px 20px;
+  font-size: 14px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 14px 0;
+}
+
+.footer-links a:hover {
+  color: var(--green);
+}
+
+@media (max-width: 900px) {
+  .about-row,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid,
+  .team-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .nav-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: var(--light);
+    flex-direction: column;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .services-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
